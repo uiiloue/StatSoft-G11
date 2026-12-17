@@ -16,3 +16,16 @@ exit 1
 預期 3 列合成異常資料皆標記。修改前第 3 列 FALSE；修改後 3 列皆 TRUE。見 results/r_output.txt。
 ## T04 查詢工具啟動與邊界（AI 執行，Streamlit 測試介面）
 預設預算 120 元與最低 50 元皆無例外；50 元時顯示「沒有全達標組合」。見 results/test_app.txt。尚未用瀏覽器人工試用。
+## 非作者重跑（歐宥宜）
+- 日期：2026-12-17
+- 電腦：MacBook Air（macOS），Python 3.15.2
+- 來源：GitHub 下載的 ZIP
+- 指令：
+  - pip install -r requirements.txt
+  - python src/analyze_meals.py
+  - python src/check.py
+  - python tests/test_check.py
+  - Rscript analysis/analysis_and_plots.R
+- 結果：列數 608，不符 0，全達標 16；Python 測試通過；R 執行完成，測試案例 3 三列皆 TRUE
+- 彙總表與主資料相符：TRUE
+- 問題：無錯誤
