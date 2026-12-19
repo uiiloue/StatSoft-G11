@@ -1,5 +1,3 @@
-# 0. 若尚未安裝套件，請先在 Console 執行一次（裝好後可保持註解）：
-# install.packages(c("readxl", "dplyr", "tidyr", "ggplot2"))
 
 suppressPackageStartupMessages({
   library(readxl)
