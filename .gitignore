@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+
+# Mac
+.DS_Store
+
+# 密碼與私密檔案
+.env
+*.key
+
+# 私密文件（不放公開 repo）
+private/
+個人反思*
+同意書*
